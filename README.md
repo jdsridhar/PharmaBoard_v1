@@ -13,4 +13,4 @@ Open outputs/PharmaBoard.html for the current offline lessons. See reports/BP104
 
 [Open PharmaBoard](https://jdsridhar.github.io/PharmaBoard_v1/)
 
-The public release is in docs/. Download docs/index.html to study offline. The setup instructions above apply to the local curriculum workspace. The public version contains ten lessons for BP104T, pending faculty review.
+The public release is in docs/. Download docs/index.html to study offline. The setup instructions above apply to the local curriculum workspace. The public version contains 30 lessons and 103 quiz questions for BP104T, pending faculty review.
