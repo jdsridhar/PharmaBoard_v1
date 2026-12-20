@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+/docs/*
+!/docs/index.html
+!/docs/Licenses.txt
+!/docs/.nojekyll
